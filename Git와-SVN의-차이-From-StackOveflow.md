@@ -1,5 +1,5 @@
 출처:http://stackoverflow.com/questions/871/why-is-git-better-than-subversion
-# ㄴㅇㄹㄴㅇㄹ
+# Why is Git better than Subversion?
 
 Git is not better than Subversion. But is also not worse. It's different.
 
