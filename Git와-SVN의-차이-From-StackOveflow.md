@@ -1,7 +1,11 @@
 출처:http://stackoverflow.com/questions/871/why-is-git-better-than-subversion
+모두의 힘을 모아 틈틈히 번역해보자
+
 # Why is Git better than Subversion?
+(왜 깃이 서브버전보다 나은가?)
 
 Git is not better than Subversion. But is also not worse. It's different.
+(깃이 서브보다 좋은게 아니다, 하지만 나쁘지도 않다. 두개가 다를뿐!)
 
 The key difference is that it is decentralized. Imagine you are a developer on the road, you develop on your laptop and you want to have source control so that you can go back 3 hours.
 
