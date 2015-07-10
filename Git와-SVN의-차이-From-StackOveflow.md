@@ -15,8 +15,11 @@ The key difference is that it is decentralized.
 (의역: 두개가 다른 핵심은 그것이 분산적이다.)
 
 Imagine you are a developer on the road, you develop on your laptop and you want to have source control so that you can go back 3 hours.
+(상상해보자 지금 너는 길 바닥에 있는 개발자고, 랩탑으로 개발하고 있다. 너는 소스컨트롤로 3시간 전으로 돌아가고 싶다. )
+(좀더 의역: 예를 들어, 밖에서 랩탑을 이용해서 개발 하던 중, 3시간 전 소스로 돌아가고 싶다고 가정하면 )
 
 With Subversion, you have a Problem: The SVN Repository may be in a location you can't reach (in your company, and you don't have internet at the moment), you cannot commit. If you want to make a copy of your code, you have to literally copy/paste it.
+(SVN의 경우엔, 넌 문제를 갖게 된다. SVN 레포지토리는 아마도 
 
 With Git, you do not have this problem. Your local copy is a repository, and you can commit to it and get all benefits of source control. When you regain connectivity to the main repository, you can commit against it.
 
