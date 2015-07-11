@@ -9,7 +9,6 @@ Git is not better than Subversion. But is also not worse. It's different.
 (깃이 서브보다 좋은게 아니다, 하지만 나쁘지도 않다. 두개가 다를뿐!)
 
 The key difference is that it is decentralized. 
-( 키 다름은 그것이 분산적이다 )
 ( 개가 다른건 분산되어 있다는 것이다)
 ( 키차이는 개가 분산되어 있다.
 (의역: 두개가 다른 핵심은 그것이 분산적이다.)
