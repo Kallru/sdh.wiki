@@ -13,4 +13,6 @@ Welcome to the sdh wiki!
 * shard_ptr 예제, 디버깅해서 Ref Count 보기, 순환참조 문제 디버깅
 * renderer? 이건 아마 선형대수 몇개만 해도 한세월 걸릴것 같은뎅
 
+네트워크 처리는 boost asio를 써서 만들자
+
 흠 또 뭐가 있을까
