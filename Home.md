@@ -9,6 +9,7 @@ Welcome to the sdh wiki!
 * 간단한 채팅
 * vector 클래스
 * AI 오목두기
+* 네트워크 3D 오목? or 체스? 여튼 요런거?
 * renderer? 이건 아마 선형대수 몇개만 해도 한세월 걸릴것 같은뎅
 
 흠 또 뭐가 있을까
