@@ -5,16 +5,19 @@
 (왜 깃이 서브버전보다 나은가?)
 
 Git is not better than Subversion. But is also not worse. It's different.  
-(깃이 서브보다 좋은게 아니다, 하지만 나쁘지도 않다. 두개가 다를뿐!)
+(깃이 서브보다 좋은게 아니다, 하지만 나쁘지도 않다. 두개가 다를뿐!)  
+깃이 서브버전보다 좋은건 아니다 그렇다고 나쁘지도 않다. 두개는 서로 다르다
 
 The key difference is that it is decentralized.  
 ( 개가 다른건 분산되어 있다는 것이다)  
 ( 키차이는 개가 분산되어 있다.  
 (의역: 두개가 다른 핵심은 그것이 분산적이다.)  
+가장 큰 차이점은 분산화에 있다.
 
 Imagine you are a developer on the road, you develop on your laptop and you want to have source control so that you can go back 3 hours.  
 (상상해보자 지금 너는 길 바닥에 있는 개발자고, 랩탑으로 개발하고 있다. 너는 소스컨트롤로 3시간 전으로 돌아가고 싶다. )  
-(좀더 의역: 예를 들어, 밖에서 랩탑을 이용해서 개발 하던 중, 3시간 전 소스로 돌아가고 싶다고 가정하면 )
+(좀더 의역: 예를 들어, 밖에서 랩탑을 이용해서 개발 하던 중, 3시간 전 소스로 돌아가고 싶다고 가정하면 )  
+
 
 With Subversion, you have a Problem: The SVN Repository may be in a location you can't reach (in your company, and you don't have internet at the moment), you cannot commit. If you want to make a copy of your code, you have to literally copy/paste it.  
 (SVN의 경우엔, 넌 문제를 갖게 된다. SVN 레포지토리에 아마도 접근하지 못할꺼다(회사 안에서도 인터넷을 전혀 쓸수 없다면), 너는 커밋 할수 없다. 너가 니 코드를 복사 하고 싶다면 너는 말 그대로 카피/페이스트 뿐이다)
