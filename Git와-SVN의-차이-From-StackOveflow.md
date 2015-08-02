@@ -12,7 +12,8 @@ The key difference is that it is decentralized.
 ( 개가 다른건 분산되어 있다는 것이다)  
 ( 키차이는 개가 분산되어 있다.  
 (의역: 두개가 다른 핵심은 그것이 분산적이다.)  
-가장 큰 차이점은 분산화에 있다.
+( 가장 큰 차이점은 분산화에 있다. )
+핵심 차이는 분산화이다
 
 Imagine you are a developer on the road, you develop on your laptop and you want to have source control so that you can go back 3 hours.  
 (상상해보자 지금 너는 길 바닥에 있는 개발자고, 랩탑으로 개발하고 있다. 너는 소스컨트롤로 3시간 전으로 돌아가고 싶다. )  
