@@ -18,18 +18,29 @@ The key difference is that it is decentralized.
 Imagine you are a developer on the road, you develop on your laptop and you want to have source control so that you can go back 3 hours.  
 (상상해보자 지금 너는 길 바닥에 있는 개발자고, 랩탑으로 개발하고 있다. 너는 소스컨트롤로 3시간 전으로 돌아가고 싶다. )  
 (좀더 의역: 예를 들어, 밖에서 랩탑을 이용해서 개발 하던 중, 3시간 전 소스로 돌아가고 싶다고 가정하면 )  
+상상해보자 너는 길에서 너의 랩탑으로 개발하고 있다 그리고 소스 컨트롤을 갖고 싶다, 그것은 넌 3시간 전으로 돌아갈수 있다.
 
 
 With Subversion, you have a Problem: The SVN Repository may be in a location you can't reach (in your company, and you don't have internet at the moment), you cannot commit. If you want to make a copy of your code, you have to literally copy/paste it.  
 (SVN의 경우엔, 넌 문제를 갖게 된다. SVN 레포지토리에 아마도 접근하지 못할꺼다(회사 안에서도 인터넷을 전혀 쓸수 없다면), 너는 커밋 할수 없다. 너가 니 코드를 복사 하고 싶다면 너는 말 그대로 카피/페이스트 뿐이다)
 
-With Git, you do not have this problem. Your local copy is a repository, and you can commit to it and get all benefits of source control. When you regain connectivity to the main repository, you can commit against it.
+SVN은 문제가 있다. SVN 리포지토리는 아마도 니 범위 안에 없다, (회사 안에서, 그때 인터넷을 사용 할 수 없다면), 너는 커밋 할 수 없다. 만약 너가 너의 코드를 복사 하고 싶다면, 너는 그야말로 카피/페이스트 이다.
 
-This looks good at first, but just keep in mind the added complexity to this approach.
+SVN의 경우, 너는 문제를 갖게 된다. SVN 리포지토리는 너가 도달 할 수 없는 위치에 있을 것이다.(회사 안에서 인터넷을 사용 할수 없는 순간에도) 당신은 커밋 할 수 없다. 니가 너의 코드를 복사 하고 싶다면 넌 문자 그대로 카피앤페이스트를 해야한다.
 
-Git seems to be the "new, shiny, cool" thing. It's by no means bad (there is a reason Linus wrote it for the Linux Kernel development after all), but I feel that many people jump on the "Distributed Source Control" train just because it's new and is written by Linus Torvalds, without actually knowing why/if it's better.
+With Git, you do not have this problem. Your local copy is a repository, and you can commit to it and get all benefits of source control. When you regain connectivity to the main repository, you can commit against it. 
+Git의 경우, 넌 아무 문제가 없다. 너의 로컬 복사는 하나의 리포지토리이다, 그리고 그것에 커밋 할 수 있다 그리고 모든 소스 컨트롤의 혜택을 갖는다. 니가 메인 리포지토리에 연결을 회복 했을 때, 넌 거기에 대해서 커밋 할 수 있다.
 
-Subversion has Problems, but so does Git, Mercurial, CVS, TFS or whatever.
+This looks good at first, but just keep in mind the added complexity to this approach.  
+처음에 주목해라?, 하지만 이 방법에는 추가된 복잡성을 염두해 두어야 한다.  
+
+Git seems to be the "new, shiny, cool" thing. It's by no means bad (there is a reason Linus wrote it for the Linux Kernel development after all), but I feel that many people jump on the "Distributed Source Control" train just because it's new and is written by Linus Torvalds, without actually knowing why/if it's better.  
+깃은 새롭고, 빛나고, 쿨해보인다. 그것은 나쁜 의미가 아니다. (그것들의 이유는 리누스가 리눅스 커널 개발을 위해 모든 이후에 작성했다.???)
+
+하지만 나는 많은 사람들이 그냥 따라서 "분산 소스 컨트롤"로 점프 한 것으로 느낀다. 왜냐하면 그것은 새롭고, 리누스 토라벌스에 의해 작성됬고, 실제로 왜 그것이 더 나은지 모르고  
+
+Subversion has Problems, but so does Git, Mercurial, CVS, TFS or whatever.  
+서브버전은 문제들을 갖고 있다, 하지만 그래서 깃, 머큐리얼, CVS, TFS 또는 어떤 것이든 해라???
 
 Edit: So this answer is now a year old and still generates many upvotes, so I thought I'll add some more explanations. In the last year since writing this, Git has gained a lot of momentum and support, particularly since sites like GitHub really took off. I'm using both Git and Subversion nowadays and I'd like to share some personal insight.
 
