@@ -30,3 +30,7 @@ Welcome to the sdh wiki!
 흠 또 뭐가 있을까
 
 **asio 설치 및 사용 방법을 갈켜주고, 알아서 채팅 만들기!! 를 과제로 하자 :D**
+
+http://user.xmission.com/~legalize/book/preview/poster/pipeline-9.0.png
+
+http://3dapi.com/blc/
