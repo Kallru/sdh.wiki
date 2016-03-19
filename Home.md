@@ -34,3 +34,6 @@ Welcome to the sdh wiki!
 http://user.xmission.com/~legalize/book/preview/poster/pipeline-9.0.png
 
 http://3dapi.com/blc/
+
+Renderring
+https://simonschreibt.de/gat/renderhell-book2/
