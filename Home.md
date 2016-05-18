@@ -39,3 +39,7 @@ Renderring
 https://simonschreibt.de/gat/renderhell-book2/
 
 http://www.rastertek.com/tutdx11.html
+
+벡터 설명
+
+http://mrw0119.tistory.com/12
